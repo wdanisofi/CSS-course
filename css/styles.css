@@ -5,9 +5,9 @@
 }
 
 body {
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
+  min-height: 100vh;
   padding: 2rem;
   font-family: system-ui, -apple-system, sans-serif;
   color: #fff;
@@ -28,14 +28,23 @@ main {
 }
 
 p {
-  color: #ddd;
   line-height: 1.6;
+  color: #ddd;
 }
 
 footer {
-  margin-top: 2rem;
   padding-top: 1rem;
-  border-top: 1px solid #555;
-  text-align: center;
+  margin-top: 2rem;
   font-size: 0.875rem;
+  text-align: center;
+  border-top: 1px solid #555;
+}
+
+a {
+  color: #94cbf8;
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
 }
