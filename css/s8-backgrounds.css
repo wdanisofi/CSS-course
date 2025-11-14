@@ -1,0 +1,7 @@
+.container {
+  width: 70%;
+  height: 100vh;
+  margin: 30px auto;
+  background: url('/assets/images/pokemon.png') no-repeat center right,
+    url('/assets/images/pokeball.png') no-repeat 300px center, rgb(65 143 125);
+}
